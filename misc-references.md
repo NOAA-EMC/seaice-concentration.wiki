@@ -11,3 +11,7 @@ Some other sites with gridded sea ice concentration analysis
 * [OSI-SAF](https://osi-saf.eumetsat.int/products/sea-ice-products)
 * [Norwegian Met Institute](https://cryo.met.no/en/automatic-sea-ice-analysis)
 
+Masks
+* [Grumbine, a posteriori filtering, 2009](https://zenodo.org/records/7245178)
+* [Grumbine, grid/bounding curve reconciler, 20NN]()
+* [NSIDC Land](https://daacdata.apps.nsidc.org/pub/DATASETS/nsidc0780_seaice_polarstereo_grid_v1/netcdf/?C=S;O=D)
