@@ -15,3 +15,10 @@ A, hopefully, short guide to getting, building, and running the ice concentratio
   * Hera
   * Gaea
 
+* Run (preparation):
+  You'll need a 'yesterday' analysis for a full, clean run. If 'yesterday' is not available, you can run without it. The difference being that the L4 outputs will have gaps where there weren't observations today.
+  You'll also want 
+  * satellite data tanks ... (dcom management)
+  * ims analysis
+  * sst analysis
+
